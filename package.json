@@ -1,0 +1,11 @@
+{
+  "name": "factorial-app",
+  "version": "1.0.0",
+  "main": "src/factorial.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
